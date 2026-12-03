@@ -233,7 +233,7 @@ class _OverallBudget extends StatelessWidget {
     return _BudgetProgress(
       title: 'Overall',
       iconKey: 'savings',
-      colorValue: 0xFF0F6E56,
+      colorValue: 0xFF0078F6,
       snapshot: snapshot,
       onTap: onEdit,
     );

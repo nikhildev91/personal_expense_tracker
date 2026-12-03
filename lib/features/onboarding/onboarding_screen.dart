@@ -72,19 +72,25 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                     return Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Container(
-                          width: 120,
-                          height: 120,
-                          decoration: BoxDecoration(
-                            color: scheme.primaryContainer,
-                            shape: BoxShape.circle,
-                          ),
-                          child: Icon(
-                            page.icon,
-                            size: 56,
-                            color: scheme.onPrimaryContainer,
-                          ),
-                        ),
+                        index == 0
+                            ? Image.asset(
+                                'assets/brand/logo.png',
+                                width: 148,
+                                height: 148,
+                              )
+                            : Container(
+                                width: 120,
+                                height: 120,
+                                decoration: BoxDecoration(
+                                  color: scheme.primaryContainer,
+                                  shape: BoxShape.circle,
+                                ),
+                                child: Icon(
+                                  page.icon,
+                                  size: 56,
+                                  color: scheme.onPrimaryContainer,
+                                ),
+                              ),
                         const SizedBox(height: 28),
                         Text(
                           page.title,

@@ -42,7 +42,7 @@ const categoryPalette = <int>[
   0xFFB06A9A,
   0xFF6E7781,
   0xFF1F8A4C,
-  0xFF0F6E56,
+  0xFF0078F6,
 ];
 
 IconData categoryIcon(String key) =>

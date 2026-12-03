@@ -94,7 +94,7 @@ const defaultCategories = [
   CategorySeed(
     name: 'Business',
     iconKey: 'business',
-    colorValue: 0xFF0F6E56,
+    colorValue: 0xFF0078F6,
     kind: 'income',
   ),
   CategorySeed(

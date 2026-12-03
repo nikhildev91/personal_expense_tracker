@@ -34,15 +34,33 @@ class HomeScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+        title: Row(
           children: [
-            Text(
-              greetingFor(DateTime.now()),
-              style: Theme.of(context).textTheme.labelLarge
-                  ?.copyWith(color: scheme.onSurfaceVariant),
+            Image.asset(
+              'assets/brand/logo.png',
+              width: 40,
+              height: 40,
             ),
-            const Text('Expense Tracker'),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    greetingFor(DateTime.now()),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: Theme.of(context).textTheme.labelLarge
+                        ?.copyWith(color: scheme.onSurfaceVariant),
+                  ),
+                  const Text(
+                    'Expense Tracker',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ],
+              ),
+            ),
           ],
         ),
         actions: [
